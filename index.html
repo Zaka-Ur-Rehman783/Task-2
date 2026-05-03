@@ -1,0 +1,262 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catchub Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#efefef;
+    color:#222;
+    line-height:1.4;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:1200px;
+    max-width:95%;
+    margin:auto;
+}
+
+.section{
+    padding:70px 0;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+    padding-top:50px;
+}
+
+.left h1{
+    font-size:78px;
+    color:#ef5a29;
+    font-style:italic;
+    margin-bottom:20px;
+}
+
+.tag{
+    letter-spacing:5px;
+    font-size:26px;
+    font-weight:700;
+}
+
+.sub{
+    font-size:28px;
+    color:#777;
+    margin:10px 0 35px;
+}
+
+.stores{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.stores img{
+    height:58px;
+}
+
+.phones{
+    width:46%;
+}
+
+.split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:60px;
+}
+
+.text h2{
+    font-size:48px;
+    letter-spacing:8px;
+    margin-bottom:20px;
+}
+
+.text p{
+    font-size:32px;
+    color:#777;
+}
+
+.center{
+    text-align:center;
+}
+
+.feature-img{
+    max-width:520px;
+    margin:auto;
+}
+
+.footer{
+    text-align:center;
+    padding:60px 0 80px;
+}
+
+.footer p{
+    font-size:22px;
+    color:#444;
+    margin:25px 0;
+}
+
+.contact{
+    color:#4aa3ff;
+}
+
+.logo-small{
+    width:90px;
+    margin:20px auto 0;
+}
+
+.wave{
+    background:linear-gradient(170deg,#efefef 55%,#f6f6f6 55%);
+}
+
+.center-store{
+    justify-content:center;
+}
+
+@media(max-width:900px){
+
+.hero,
+.split{
+    display:block;
+}
+
+.phones,
+.left{
+    width:100%;
+    text-align:center;
+}
+
+.stores{
+    justify-content:center;
+}
+
+.left h1{
+    font-size:56px;
+}
+
+.tag{
+    font-size:18px;
+}
+
+.sub{
+    font-size:22px;
+}
+
+.text h2{
+    font-size:34px;
+}
+
+.text p{
+    font-size:24px;
+}
+
+.section{
+    padding:45px 0;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<section class="hero section">
+    <div class="left">
+        <h1>Catchub</h1>
+        <div class="tag">WATCH. COMMUNICATE. CREATE.</div>
+        <div class="sub">Everything you need to socialise</div>
+
+        <div class="stores">
+            <img src="images/play_store.png" alt="Play Store">
+            <img src="images/app_store.png" alt="App Store">
+        </div>
+    </div>
+
+    <div class="phones">
+        <img src="images/top_screens.png" alt="Phones Preview">
+    </div>
+</section>
+
+<section class="section split">
+    <div class="feature-img">
+        <img src="images/sec_screens.png" alt="Channels">
+    </div>
+
+    <div class="text center">
+        <h2>CHANNELS</h2>
+        <p>
+            Enjoy the videos and music you love.<br>
+            Create your own business<br>
+            or entertainment channel.
+        </p>
+    </div>
+</section>
+
+<section class="section split wave">
+    <div class="text center">
+        <h2>MESSAGES</h2>
+        <p>
+            Communicate seamlessly.<br>
+            Create your own professional<br>
+            or social group chat
+        </p>
+    </div>
+
+    <div class="feature-img">
+        <img src="images/thhh_screens.png" alt="Messages">
+    </div>
+</section>
+
+<section class="section split">
+    <div class="feature-img">
+        <img src="images/for_screens.png" alt="Future Features">
+    </div>
+
+    <div class="text center">
+        <h2>IN FUTURE</h2>
+        <p>
+            Communicate seamlessly.<br>
+            Create your own professional<br>
+            or social group chat
+        </p>
+    </div>
+</section>
+
+<section class="footer">
+    <p>For download click here:</p>
+
+    <div class="stores center-store">
+        <img src="images/play_store.png" alt="Play Store">
+        <img src="images/app_store.png" alt="App Store">
+    </div>
+
+    <p>Any questions? Feel free to <span class="contact">CONTACT US</span></p>
+
+    <img class="logo-small" src="images/logo.png" alt="Logo">
+    <img class="logo-small" src="images/peratude.png" alt="Partner Logo">
+</section>
+
+</div>
+
+</body>
+</html>
